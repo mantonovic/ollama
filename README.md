@@ -30,6 +30,7 @@ no-cgroups = false
 Open a terminal and run the following command to start the Ollama container:
 
 ```bash
+cd ~/workspace/ai/ollama
 docker run -it --rm --gpus=all \
     --name ollama \
     -v ./data:/root/.ollama \
@@ -83,3 +84,7 @@ Real-time refresh with:
 ```bash
 nvidia-smi --loop=1
 ```
+
+## Open Web UI
+
+Check https://github.com/open-webui/open-webui for more information on how to run the web UI.
